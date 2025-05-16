@@ -1,1 +1,1 @@
-Welcome to the bike-balance-app wiki!
+[User Manual](https://github.com/Yffum/bike-balance-app/wiki/User-Manual)
