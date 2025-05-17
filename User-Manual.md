@@ -1,6 +1,5 @@
 # Setup
-
-- set python interpreter
+The core simulation of Bike Balance runs in Python 3.10+ and relies on NumPy and SciPy
 
 # Parameters
 
