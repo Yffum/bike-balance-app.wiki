@@ -21,7 +21,7 @@ The agent tab sets parameters related to the agent rebalancing bike stations.
   - The length of time within the simulation before the agent should arrive at the End Station.
 
 - `Agent Mode`
-  - Determines the strategy used by the agent
+  - The strategy used by the agent to determine its actions
   - Basic uses a simple greedy algorithm that finds the next station with the highest immediate reward per trip time.
   - Smart uses a limited Monte Carlo tree search to estimate the best next station to earn the highest overall reward over the course of the excursion.
 
@@ -30,7 +30,38 @@ The agent tab sets parameters related to the agent rebalancing bike stations.
 The simulation tab sets general simulation parameters.
 
 - `Warmup Time`
-  -
+  - The amount of simulated time before the agent begins its excursion
+  - Warmup time allows the stations to become more unbalanced and increases the overall rewards available.
+
+- `Mode`
+  - `Single Run`
+    - Simulates the agent taking a single excursion.
+    - If no static seed is used, a random seed will be generated.
+  - `Batch`
+    - Performs replications of the single excursion simulation using random seeds.
+
+#### Batch Settings
+
+- `Randomize Start/End Station`
+  - If this box is checked, each replication uses random start and end stations. The currently selected start/end station settings in the agent tab are ignored.
+
+- `Confidence Level`
+  - The confidence level used to determine the margin of error for batch results.
+
+- `Parallel Batch Size`
+  - The number of replications to run as parallel processes. Batch simulations iteratively run parallel batches of this size until the target sample size or precision is reached (depending on Batch Mode).
+
+- `Max Runtime`
+  - If a simulation batch exceeds this runtime (in real time), the process will stop (regardless of other parameters).
+
+- `Batch Mode`
+  - `Fixed Sample Size`
+    - The simulation batch will run the given number of replications (rounded up to the nearest multiple of the selected Parallel Batch Size).
+  - `Precision Based`
+    - The program progressively calculates the margin of error of results stats and the replications stop once one of the given margin of error thresholds is met.
+    - `Min sample size`
+      - The minimum number of samples before the program begins calculating margin of error. If this value is too low, the margins of error in the results will be inaccurate.
+
 
 
 # Running the Simulation
