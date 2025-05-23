@@ -3,7 +3,7 @@ The core simulation of Bike Balance runs in Python 3.10+ and relies on NumPy and
 
 If the simulation fails to launch entirely, try setting the Python interpreter to the direct path of your Python installation:
 - Open the Settings tab near the top right corner of the window.
-- Type in or paste the path to your Python installation, e.g., "C:/Users/<user>/AppData/Local/Programs/Python/Python311/python.exe" and press return.
+- Type in or paste the path to your Python installation, e.g., "C:/Users/\<user\>/AppData/Local/Programs/Python/Python311/python.exe" and press return.
 
 # Parameters
 Simulation parameters can be adjusted prior to running the simulation using the Agent, Simulation, and Station tabs, as well as the map.
